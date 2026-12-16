@@ -13,5 +13,6 @@ Interested in **Backend Development** and **DevOps**
 ### Currently Learning
 
 - **Backend & Testing:** FastAPI, Pytest
+- **DevOps** CI/CD Pipeline
 - **Databases:** SQLite, PostgreSQL
 - **Algorithms:** Competitive programming & algorithmic problem solving
